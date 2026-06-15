@@ -1,4 +1,9 @@
-## Hi there 👋
+## Hola DataMasters 👋
+
+Soy Christian estudiante de la UNI 8vo ciclo en la carrera de Ingeniería de Sistemas.
+Me estoy enfocando mi camino profesional a la data.
+Estudio las herramientas necesarias por mi cuenta en plataforma digital como DataCamp y otras plataformas que tiene el plan estudiante y poder aprovechar al maximo lo que ofrecen.
+Estoy en búsqueda de un puesto como prácticante pre-profesional.
 
 <!--
 **garu-repos/garu-repos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
